@@ -1,0 +1,289 @@
+dataset,concept,state,description_index,original,rewrite,rewrite_source
+Derm7pt,pigment_network,positive,1,a dermoscopic image showing a typical pigment network,a dermoscopic photograph showing a typical pigment network,existing paired minimal rewrites
+Derm7pt,pigment_network,positive,2,a regular reticular pigment network with thin evenly spaced lines,a reticular pigment network that is regular with thin evenly spaced lines,existing paired minimal rewrites
+Derm7pt,pigment_network,positive,3,typical regular pigment network in a skin lesion,typical regular pigment network in a cutaneous lesion,existing paired minimal rewrites
+Derm7pt,pigment_network,negative,1,a dermoscopic image showing an atypical pigment network,a dermoscopic photograph showing an atypical pigment network,existing paired minimal rewrites
+Derm7pt,pigment_network,negative,2,an irregular pigment network with thick uneven lines and holes,a pigment network that is irregular with thick uneven lines and holes,existing paired minimal rewrites
+Derm7pt,pigment_network,negative,3,atypical irregular pigment network in a skin lesion,atypical irregular pigment network in a cutaneous lesion,existing paired minimal rewrites
+Derm7pt,streaks,positive,1,a dermoscopic image showing regular streaks,a dermoscopic photograph showing regular streaks,existing paired minimal rewrites
+Derm7pt,streaks,positive,2,symmetrically distributed radial streaks at the lesion border,symmetrically distributed radial streaks at the border of the lesion,existing paired minimal rewrites
+Derm7pt,streaks,positive,3,regular peripheral streaks in a skin lesion,regular peripheral streaks in a cutaneous lesion,existing paired minimal rewrites
+Derm7pt,streaks,negative,1,a dermoscopic image showing irregular streaks,a dermoscopic photograph showing irregular streaks,existing paired minimal rewrites
+Derm7pt,streaks,negative,2,asymmetrically distributed radial streaks and pseudopods,radial streaks and pseudopods distributed asymmetrically,existing paired minimal rewrites
+Derm7pt,streaks,negative,3,irregular peripheral streaks in a skin lesion,irregular peripheral streaks in a cutaneous lesion,existing paired minimal rewrites
+Derm7pt,dots_and_globules,positive,1,a dermoscopic image showing regular dots and globules,a dermoscopic photograph showing regular dots and globules,existing paired minimal rewrites
+Derm7pt,dots_and_globules,positive,2,uniform dots and globules with similar size color and spacing,even dots and globules with similar size color and spacing,existing paired minimal rewrites
+Derm7pt,dots_and_globules,positive,3,regularly distributed pigmented globules in a skin lesion,regularly distributed pigmented globules in a cutaneous lesion,existing paired minimal rewrites
+Derm7pt,dots_and_globules,negative,1,a dermoscopic image showing irregular dots and globules,a dermoscopic photograph showing irregular dots and globules,existing paired minimal rewrites
+Derm7pt,dots_and_globules,negative,2,uneven dots and globules varying in size color and spacing,nonuniform dots and globules varying in size color and spacing,existing paired minimal rewrites
+Derm7pt,dots_and_globules,negative,3,irregularly distributed pigmented globules in a skin lesion,irregularly distributed pigmented globules in a cutaneous lesion,existing paired minimal rewrites
+Derm7pt,pigmentation,positive,1,a dermoscopic image showing regular pigmentation,a dermoscopic photograph showing regular pigmentation,existing paired minimal rewrites
+Derm7pt,pigmentation,positive,2,uniform regularly distributed pigmentation in a skin lesion,uniform regularly distributed pigmentation in a cutaneous lesion,existing paired minimal rewrites
+Derm7pt,pigmentation,positive,3,a regular pigmentation pattern under dermoscopy,a regular pigmentation pattern on dermoscopy,existing paired minimal rewrites
+Derm7pt,pigmentation,negative,1,a dermoscopic image showing irregular pigmentation,a dermoscopic photograph showing irregular pigmentation,existing paired minimal rewrites
+Derm7pt,pigmentation,negative,2,uneven irregularly distributed pigmentation in a skin lesion,uneven irregularly distributed pigmentation in a cutaneous lesion,existing paired minimal rewrites
+Derm7pt,pigmentation,negative,3,an irregular pigmentation pattern under dermoscopy,an irregular pigmentation pattern on dermoscopy,existing paired minimal rewrites
+Derm7pt,diagnostic_difficulty,positive,1,a dermoscopic image showing high diagnostic difficulty,a dermoscopic photograph showing high diagnostic difficulty,existing paired minimal rewrites
+Derm7pt,diagnostic_difficulty,positive,2,a skin lesion with high diagnostic difficulty,a cutaneous lesion with high diagnostic difficulty,existing paired minimal rewrites
+Derm7pt,diagnostic_difficulty,positive,3,high diagnostic difficulty visible in a dermoscopic image,high diagnostic difficulty apparent in a dermoscopic image,existing paired minimal rewrites
+Derm7pt,diagnostic_difficulty,negative,1,a dermoscopic image showing low diagnostic difficulty,a dermoscopic photograph showing low diagnostic difficulty,existing paired minimal rewrites
+Derm7pt,diagnostic_difficulty,negative,2,a skin lesion with low diagnostic difficulty,a cutaneous lesion with low diagnostic difficulty,existing paired minimal rewrites
+Derm7pt,diagnostic_difficulty,negative,3,low diagnostic difficulty visible in a dermoscopic image,low diagnostic difficulty apparent in a dermoscopic image,existing paired minimal rewrites
+Derm7pt,lesion_elevation,positive,1,a dermoscopic image showing high lesion elevation,a dermoscopic photograph showing high lesion elevation,existing paired minimal rewrites
+Derm7pt,lesion_elevation,positive,2,a skin lesion with high lesion elevation,a cutaneous lesion with high lesion elevation,existing paired minimal rewrites
+Derm7pt,lesion_elevation,positive,3,high lesion elevation visible in a dermoscopic image,high lesion elevation apparent in a dermoscopic image,existing paired minimal rewrites
+Derm7pt,lesion_elevation,negative,1,a dermoscopic image showing low lesion elevation,a dermoscopic photograph showing low lesion elevation,existing paired minimal rewrites
+Derm7pt,lesion_elevation,negative,2,a skin lesion with low lesion elevation,a cutaneous lesion with low lesion elevation,existing paired minimal rewrites
+Derm7pt,lesion_elevation,negative,3,low lesion elevation visible in a dermoscopic image,low lesion elevation apparent in a dermoscopic image,existing paired minimal rewrites
+IDRiD,retinopathy_severity,positive,1,a retinal fundus image showing high diabetic retinopathy severity,a retinal fundus photograph showing high diabetic retinopathy severity,existing paired minimal rewrites
+IDRiD,retinopathy_severity,positive,2,a fundus photograph with high diabetic retinopathy severity,a fundus image with high diabetic retinopathy severity,existing paired minimal rewrites
+IDRiD,retinopathy_severity,positive,3,high diabetic retinopathy severity visible in a retinal image,high diabetic retinopathy severity apparent in a retinal image,existing paired minimal rewrites
+IDRiD,retinopathy_severity,negative,1,a retinal fundus image showing low diabetic retinopathy severity,a retinal fundus photograph showing low diabetic retinopathy severity,existing paired minimal rewrites
+IDRiD,retinopathy_severity,negative,2,a fundus photograph with low diabetic retinopathy severity,a fundus image with low diabetic retinopathy severity,existing paired minimal rewrites
+IDRiD,retinopathy_severity,negative,3,low diabetic retinopathy severity visible in a retinal image,low diabetic retinopathy severity apparent in a retinal image,existing paired minimal rewrites
+IDRiD,macular_edema_risk,positive,1,a retinal fundus image showing high risk of diabetic macular edema,a retinal fundus photograph showing high risk of diabetic macular edema,existing paired minimal rewrites
+IDRiD,macular_edema_risk,positive,2,a fundus photograph with high risk of diabetic macular edema,a fundus image with high risk of diabetic macular edema,existing paired minimal rewrites
+IDRiD,macular_edema_risk,positive,3,high diabetic macular edema risk visible in a retinal image,high diabetic macular edema risk apparent in a retinal image,existing paired minimal rewrites
+IDRiD,macular_edema_risk,negative,1,a retinal fundus image showing low risk of diabetic macular edema,a retinal fundus photograph showing low risk of diabetic macular edema,existing paired minimal rewrites
+IDRiD,macular_edema_risk,negative,2,a fundus photograph with low risk of diabetic macular edema,a fundus image with low risk of diabetic macular edema,existing paired minimal rewrites
+IDRiD,macular_edema_risk,negative,3,low diabetic macular edema risk visible in a retinal image,low diabetic macular edema risk apparent in a retinal image,existing paired minimal rewrites
+CBIS-DDSM,breast_density,positive,1,a mammogram showing high breast density,a mammogram depicting high breast density,existing paired minimal rewrites
+CBIS-DDSM,breast_density,positive,2,a mammographic image with high breast density,a mammography image with high breast density,existing paired minimal rewrites
+CBIS-DDSM,breast_density,positive,3,high breast density visible on mammography,high breast density apparent on mammography,existing paired minimal rewrites
+CBIS-DDSM,breast_density,negative,1,a mammogram showing low breast density,a mammogram depicting low breast density,existing paired minimal rewrites
+CBIS-DDSM,breast_density,negative,2,a mammographic image with low breast density,a mammography image with low breast density,existing paired minimal rewrites
+CBIS-DDSM,breast_density,negative,3,low breast density visible on mammography,low breast density apparent on mammography,existing paired minimal rewrites
+CBIS-DDSM,spiculated_vs_circumscribed,positive,1,a mammogram showing a spiculated mass margin,a mammogram depicting a spiculated mass margin,existing paired minimal rewrites
+CBIS-DDSM,spiculated_vs_circumscribed,positive,2,a breast mass with radiating spicules and an irregular margin,a mammary mass with radiating spicules and an irregular margin,existing paired minimal rewrites
+CBIS-DDSM,spiculated_vs_circumscribed,positive,3,a spiculated non-circumscribed mass on mammography,a spiculated non-circumscribed mass in a mammogram,existing paired minimal rewrites
+CBIS-DDSM,spiculated_vs_circumscribed,negative,1,a mammogram showing a circumscribed mass margin,a mammogram depicting a circumscribed mass margin,existing paired minimal rewrites
+CBIS-DDSM,spiculated_vs_circumscribed,negative,2,a breast mass with a smooth sharply defined margin,a mammary mass with a smooth sharply defined margin,existing paired minimal rewrites
+CBIS-DDSM,spiculated_vs_circumscribed,negative,3,a regular circumscribed mass on mammography,a regular circumscribed mass in a mammogram,existing paired minimal rewrites
+CBIS-DDSM,ill_defined_vs_circumscribed,positive,1,a mammogram showing an ill-defined mass margin,a mammogram depicting an ill-defined mass margin,existing paired minimal rewrites
+CBIS-DDSM,ill_defined_vs_circumscribed,positive,2,a breast mass with a poorly defined indistinct boundary,a mammary mass with a poorly defined indistinct boundary,existing paired minimal rewrites
+CBIS-DDSM,ill_defined_vs_circumscribed,positive,3,an irregular ill-defined mass on mammography,an irregular ill-defined mass in a mammogram,existing paired minimal rewrites
+CBIS-DDSM,ill_defined_vs_circumscribed,negative,1,a mammogram showing a circumscribed mass margin,a mammogram depicting a circumscribed mass margin,existing paired minimal rewrites
+CBIS-DDSM,ill_defined_vs_circumscribed,negative,2,a breast mass with a smooth sharply defined margin,a mammary mass with a smooth sharply defined margin,existing paired minimal rewrites
+CBIS-DDSM,ill_defined_vs_circumscribed,negative,3,a regular circumscribed mass on mammography,a regular circumscribed mass in a mammogram,existing paired minimal rewrites
+CBIS-DDSM,irregular_vs_oval_shape,positive,1,a mammogram showing an irregularly shaped breast mass,a mammogram depicting an irregularly shaped breast mass,existing paired minimal rewrites
+CBIS-DDSM,irregular_vs_oval_shape,positive,2,a breast mass with an irregular non-oval shape,a mammary mass with an irregular non-oval shape,existing paired minimal rewrites
+CBIS-DDSM,irregular_vs_oval_shape,positive,3,irregular mass shape on mammography,irregular mass shape in a mammogram,existing paired minimal rewrites
+CBIS-DDSM,irregular_vs_oval_shape,negative,1,a mammogram showing an oval breast mass,a mammogram depicting an oval breast mass,existing paired minimal rewrites
+CBIS-DDSM,irregular_vs_oval_shape,negative,2,a breast mass with a regular oval shape,a mammary mass with a regular oval shape,existing paired minimal rewrites
+CBIS-DDSM,irregular_vs_oval_shape,negative,3,smooth oval mass shape on mammography,smooth oval mass shape in a mammogram,existing paired minimal rewrites
+ISIC,pigment_network,positive,1,a dermoscopic image showing a pigment network,a dermoscopic photograph showing a pigment network,existing paired minimal rewrites
+ISIC,pigment_network,positive,2,visible reticular pigmentation in a skin lesion,visible reticular pigmentation in a cutaneous lesion,existing paired minimal rewrites
+ISIC,pigment_network,positive,3,a skin lesion with a pigment network,a cutaneous lesion with a pigment network,existing paired minimal rewrites
+ISIC,pigment_network,negative,1,a dermoscopic image with a structureless pattern and no pigment network,a dermoscopic photograph with a structureless pattern and no pigment network,existing paired minimal rewrites
+ISIC,pigment_network,negative,2,a homogeneous lesion lacking reticular pigmentation,a uniform lesion lacking reticular pigmentation,existing paired minimal rewrites
+ISIC,pigment_network,negative,3,a skin lesion without a pigment network,a cutaneous lesion without a pigment network,existing paired minimal rewrites
+ISIC,globules,positive,1,a dermoscopic image showing pigmented globules,a dermoscopic photograph showing pigmented globules,existing paired minimal rewrites
+ISIC,globules,positive,2,visible dots and globules in a skin lesion,visible dots and globules in a cutaneous lesion,existing paired minimal rewrites
+ISIC,globules,positive,3,a lesion containing multiple round globules,the lesion containing multiple round globules,existing paired minimal rewrites
+ISIC,globules,negative,1,a homogeneous dermoscopic lesion without dots or globules,a uniform dermoscopic lesion without dots or globules,existing paired minimal rewrites
+ISIC,globules,negative,2,a skin lesion lacking pigmented globules,a cutaneous lesion lacking pigmented globules,existing paired minimal rewrites
+ISIC,globules,negative,3,a lesion with no visible globules,the lesion with no visible globules,existing paired minimal rewrites
+ISIC,milia_like_cyst,positive,1,a dermoscopic image showing milia-like cysts,a dermoscopic photograph showing milia-like cysts,existing paired minimal rewrites
+ISIC,milia_like_cyst,positive,2,small round white or yellow cysts in a skin lesion,small round white or yellow cysts in a cutaneous lesion,existing paired minimal rewrites
+ISIC,milia_like_cyst,positive,3,a lesion containing visible milia-like cysts,the lesion containing visible milia-like cysts,existing paired minimal rewrites
+ISIC,milia_like_cyst,negative,1,a dermoscopic image without white or yellow cysts,a dermoscopic photograph without white or yellow cysts,existing paired minimal rewrites
+ISIC,milia_like_cyst,negative,2,a skin lesion lacking milia-like cysts,a cutaneous lesion lacking milia-like cysts,existing paired minimal rewrites
+ISIC,milia_like_cyst,negative,3,a lesion with no visible milia-like cysts,the lesion with no visible milia-like cysts,existing paired minimal rewrites
+ISIC,negative_network,positive,1,a dermoscopic image showing a negative pigment network,a dermoscopic photograph showing a negative pigment network,existing paired minimal rewrites
+ISIC,negative_network,positive,2,pale reticular lines surrounding darker holes,pale network-like lines surrounding darker holes,existing paired minimal rewrites
+ISIC,negative_network,positive,3,a skin lesion with an inverse pigment network,a cutaneous lesion with an inverse pigment network,existing paired minimal rewrites
+ISIC,negative_network,negative,1,a dermoscopic image showing a regular positive pigment network,a dermoscopic photograph showing a regular positive pigment network,existing paired minimal rewrites
+ISIC,negative_network,negative,2,dark reticular lines surrounding lighter holes,dark network-like lines surrounding lighter holes,existing paired minimal rewrites
+ISIC,negative_network,negative,3,a skin lesion without a negative pigment network,a cutaneous lesion without a negative pigment network,existing paired minimal rewrites
+ISIC,streaks,positive,1,a dermoscopic image showing radial streaks,a dermoscopic photograph showing radial streaks,existing paired minimal rewrites
+ISIC,streaks,positive,2,peripheral streaks or pseudopods at the lesion border,peripheral streaks or pseudopods at the border of the lesion,existing paired minimal rewrites
+ISIC,streaks,positive,3,a skin lesion with visible radial projections,a cutaneous lesion with visible radial projections,existing paired minimal rewrites
+ISIC,streaks,negative,1,a dermoscopic lesion with a smooth border and no radial streaks,a lesion imaged by dermoscopy with a smooth border and no radial streaks,existing paired minimal rewrites
+ISIC,streaks,negative,2,a lesion border lacking streaks or pseudopods,the lesion border lacking streaks or pseudopods,existing paired minimal rewrites
+ISIC,streaks,negative,3,a skin lesion without peripheral radial projections,a cutaneous lesion without peripheral radial projections,existing paired minimal rewrites
+DDI,Papule,positive,1,a clinical skin image showing a raised papule,a clinical photograph of skin showing a raised papule,existing paired minimal rewrites
+DDI,Papule,positive,2,a small elevated solid skin lesion,a small elevated solid cutaneous lesion,existing paired minimal rewrites
+DDI,Papule,positive,3,a visibly raised papular lesion,a noticeably raised papular lesion,existing paired minimal rewrites
+DDI,Papule,negative,1,a clinical skin image showing a flat macule,a clinical photograph of skin showing a flat macule,existing paired minimal rewrites
+DDI,Papule,negative,2,a non-elevated flat skin lesion,a non-elevated flat cutaneous lesion,existing paired minimal rewrites
+DDI,Papule,negative,3,a skin lesion without a raised papule,a cutaneous lesion without a raised papule,existing paired minimal rewrites
+DDI,Brown(Hyperpigmentation),positive,1,a clinical skin image showing brown hyperpigmentation,a clinical photograph of skin showing brown hyperpigmentation,existing paired minimal rewrites
+DDI,Brown(Hyperpigmentation),positive,2,a dark brown hyperpigmented skin lesion,a dark brown hyperpigmented cutaneous lesion,existing paired minimal rewrites
+DDI,Brown(Hyperpigmentation),positive,3,visible excess brown pigmentation in the skin,apparent excess brown pigmentation in the skin,existing paired minimal rewrites
+DDI,Brown(Hyperpigmentation),negative,1,a clinical skin image showing a non-pigmented light lesion,a clinical photograph of skin showing a non-pigmented light lesion,existing paired minimal rewrites
+DDI,Brown(Hyperpigmentation),negative,2,a skin lesion without brown hyperpigmentation,a cutaneous lesion without brown hyperpigmentation,existing paired minimal rewrites
+DDI,Brown(Hyperpigmentation),negative,3,absence of dark brown pigmentation,the absence of dark brown pigmentation,existing paired minimal rewrites
+DDI,Erythema,positive,1,a clinical skin image showing erythema,a clinical photograph of skin showing erythema,existing paired minimal rewrites
+DDI,Erythema,positive,2,red inflamed skin surrounding a lesion,red inflamed skin surrounding the lesion,existing paired minimal rewrites
+DDI,Erythema,positive,3,visible cutaneous redness and erythema,apparent cutaneous redness and erythema,existing paired minimal rewrites
+DDI,Erythema,negative,1,a clinical skin image showing normal skin color without erythema,a clinical photograph of skin showing normal skin color without erythema,existing paired minimal rewrites
+DDI,Erythema,negative,2,a non-red skin lesion without inflammation,a non-red cutaneous lesion without inflammation,existing paired minimal rewrites
+DDI,Erythema,negative,3,absence of cutaneous redness,the absence of cutaneous redness,existing paired minimal rewrites
+DDI,Plaque,positive,1,a clinical skin image showing a raised plaque,a clinical photograph of skin showing a raised plaque,existing paired minimal rewrites
+DDI,Plaque,positive,2,a broad elevated flat-topped skin lesion,a broad elevated flat-topped cutaneous lesion,existing paired minimal rewrites
+DDI,Plaque,positive,3,a visibly raised cutaneous plaque,a noticeably raised cutaneous plaque,existing paired minimal rewrites
+DDI,Plaque,negative,1,a clinical skin image showing a flat lesion without a plaque,a clinical photograph of skin showing a flat lesion without a plaque,existing paired minimal rewrites
+DDI,Plaque,negative,2,a skin lesion without a broad raised surface,a cutaneous lesion without a broad raised surface,existing paired minimal rewrites
+DDI,Plaque,negative,3,absence of a raised cutaneous plaque,the absence of a raised cutaneous plaque,existing paired minimal rewrites
+DDI,Scale,positive,1,a clinical skin image showing surface scale,a clinical photograph of skin showing surface scale,existing paired minimal rewrites
+DDI,Scale,positive,2,a scaly flaky keratinized lesion surface,a scaly flaky keratinized surface of the lesion,existing paired minimal rewrites
+DDI,Scale,positive,3,visible scaling on a skin lesion,visible scaling on a cutaneous lesion,existing paired minimal rewrites
+DDI,Scale,negative,1,a clinical skin image showing a smooth surface without scale,a clinical photograph of skin showing a smooth surface without scale,existing paired minimal rewrites
+DDI,Scale,negative,2,a non-scaly smooth skin lesion,a non-scaly smooth cutaneous lesion,existing paired minimal rewrites
+DDI,Scale,negative,3,absence of surface scaling,the absence of surface scaling,existing paired minimal rewrites
+DDI,Dome-shaped,positive,1,a clinical skin image showing a dome-shaped lesion,a clinical photograph of skin showing a dome-shaped lesion,existing paired minimal rewrites
+DDI,Dome-shaped,positive,2,a rounded elevated dome-shaped skin nodule,a round elevated dome-shaped skin nodule,existing paired minimal rewrites
+DDI,Dome-shaped,positive,3,a lesion with a convex dome shape,the lesion with a convex dome shape,existing paired minimal rewrites
+DDI,Dome-shaped,negative,1,a clinical skin image showing a flat non-dome-shaped lesion,a clinical photograph of skin showing a flat non-dome-shaped lesion,existing paired minimal rewrites
+DDI,Dome-shaped,negative,2,a non-elevated flat skin lesion,a non-elevated flat cutaneous lesion,existing paired minimal rewrites
+DDI,Dome-shaped,negative,3,a lesion without a convex dome shape,the lesion without a convex dome shape,existing paired minimal rewrites
+DDI,Crust,positive,1,a clinical skin image showing a crusted surface,a clinical photograph of skin showing a crusted surface,existing paired minimal rewrites
+DDI,Crust,positive,2,a skin lesion covered by dried crust,a cutaneous lesion covered by dried crust,existing paired minimal rewrites
+DDI,Crust,positive,3,visible crust formation on a lesion,visible crust formation on the lesion,existing paired minimal rewrites
+DDI,Crust,negative,1,a clinical skin image showing an intact surface without crust,a clinical photograph of skin showing an intact surface without crust,existing paired minimal rewrites
+DDI,Crust,negative,2,a smooth non-crusted skin lesion,a smooth non-crusted cutaneous lesion,existing paired minimal rewrites
+DDI,Crust,negative,3,absence of dried surface crust,the absence of dried surface crust,existing paired minimal rewrites
+chexpert,Enlarged Cardiomediastinum,positive,1,a chest radiograph showing an enlarged cardiomediastinum,a chest radiograph depicting an enlarged cardiomediastinum,existing fixed CheXpert paraphrase
+chexpert,Enlarged Cardiomediastinum,positive,2,a chest x-ray with an enlarged cardiomediastinum,a chest radiograph with an enlarged cardiomediastinum,existing fixed CheXpert paraphrase
+chexpert,Enlarged Cardiomediastinum,positive,3,a radiographic image showing an enlarged cardiomediastinum,an x-ray image showing an enlarged cardiomediastinum,existing fixed CheXpert paraphrase
+chexpert,Enlarged Cardiomediastinum,negative,1,a chest radiograph showing no evidence of an enlarged cardiomediastinum,a chest radiograph depicting no evidence of an enlarged cardiomediastinum,existing fixed CheXpert paraphrase
+chexpert,Enlarged Cardiomediastinum,negative,2,a chest x-ray with no evidence of an enlarged cardiomediastinum,a chest radiograph with no evidence of an enlarged cardiomediastinum,existing fixed CheXpert paraphrase
+chexpert,Enlarged Cardiomediastinum,negative,3,a radiographic image showing no evidence of an enlarged cardiomediastinum,an x-ray image showing no evidence of an enlarged cardiomediastinum,existing fixed CheXpert paraphrase
+chexpert,Cardiomegaly,positive,1,a chest radiograph showing cardiomegaly,a chest radiograph depicting cardiomegaly,existing fixed CheXpert paraphrase
+chexpert,Cardiomegaly,positive,2,a chest x-ray with cardiomegaly,a chest radiograph with cardiomegaly,existing fixed CheXpert paraphrase
+chexpert,Cardiomegaly,positive,3,a radiographic image showing cardiomegaly,an x-ray image showing cardiomegaly,existing fixed CheXpert paraphrase
+chexpert,Cardiomegaly,negative,1,a chest radiograph showing no evidence of cardiomegaly,a chest radiograph depicting no evidence of cardiomegaly,existing fixed CheXpert paraphrase
+chexpert,Cardiomegaly,negative,2,a chest x-ray with no evidence of cardiomegaly,a chest radiograph with no evidence of cardiomegaly,existing fixed CheXpert paraphrase
+chexpert,Cardiomegaly,negative,3,a radiographic image showing no evidence of cardiomegaly,an x-ray image showing no evidence of cardiomegaly,existing fixed CheXpert paraphrase
+chexpert,Lung Opacity,positive,1,a chest radiograph showing lung opacity,a chest radiograph depicting lung opacity,existing fixed CheXpert paraphrase
+chexpert,Lung Opacity,positive,2,a chest x-ray with lung opacity,a chest radiograph with lung opacity,existing fixed CheXpert paraphrase
+chexpert,Lung Opacity,positive,3,a radiographic image showing lung opacity,an x-ray image showing lung opacity,existing fixed CheXpert paraphrase
+chexpert,Lung Opacity,negative,1,a chest radiograph showing no evidence of lung opacity,a chest radiograph depicting no evidence of lung opacity,existing fixed CheXpert paraphrase
+chexpert,Lung Opacity,negative,2,a chest x-ray with no evidence of lung opacity,a chest radiograph with no evidence of lung opacity,existing fixed CheXpert paraphrase
+chexpert,Lung Opacity,negative,3,a radiographic image showing no evidence of lung opacity,an x-ray image showing no evidence of lung opacity,existing fixed CheXpert paraphrase
+chexpert,Edema,positive,1,a chest radiograph showing pulmonary edema,a chest radiograph depicting pulmonary edema,existing fixed CheXpert paraphrase
+chexpert,Edema,positive,2,a chest x-ray with pulmonary edema,a chest radiograph with pulmonary edema,existing fixed CheXpert paraphrase
+chexpert,Edema,positive,3,a radiographic image showing pulmonary edema,an x-ray image showing pulmonary edema,existing fixed CheXpert paraphrase
+chexpert,Edema,negative,1,a chest radiograph showing no evidence of pulmonary edema,a chest radiograph depicting no evidence of pulmonary edema,existing fixed CheXpert paraphrase
+chexpert,Edema,negative,2,a chest x-ray with no evidence of pulmonary edema,a chest radiograph with no evidence of pulmonary edema,existing fixed CheXpert paraphrase
+chexpert,Edema,negative,3,a radiographic image showing no evidence of pulmonary edema,an x-ray image showing no evidence of pulmonary edema,existing fixed CheXpert paraphrase
+chexpert,Consolidation,positive,1,a chest radiograph showing pulmonary consolidation,a chest radiograph depicting pulmonary consolidation,existing fixed CheXpert paraphrase
+chexpert,Consolidation,positive,2,a chest x-ray with pulmonary consolidation,a chest radiograph with pulmonary consolidation,existing fixed CheXpert paraphrase
+chexpert,Consolidation,positive,3,a radiographic image showing pulmonary consolidation,an x-ray image showing pulmonary consolidation,existing fixed CheXpert paraphrase
+chexpert,Consolidation,negative,1,a chest radiograph showing no evidence of pulmonary consolidation,a chest radiograph depicting no evidence of pulmonary consolidation,existing fixed CheXpert paraphrase
+chexpert,Consolidation,negative,2,a chest x-ray with no evidence of pulmonary consolidation,a chest radiograph with no evidence of pulmonary consolidation,existing fixed CheXpert paraphrase
+chexpert,Consolidation,negative,3,a radiographic image showing no evidence of pulmonary consolidation,an x-ray image showing no evidence of pulmonary consolidation,existing fixed CheXpert paraphrase
+chexpert,Pneumonia,positive,1,a chest radiograph showing pneumonia,a chest radiograph depicting pneumonia,existing fixed CheXpert paraphrase
+chexpert,Pneumonia,positive,2,a chest x-ray with pneumonia,a chest radiograph with pneumonia,existing fixed CheXpert paraphrase
+chexpert,Pneumonia,positive,3,a radiographic image showing pneumonia,an x-ray image showing pneumonia,existing fixed CheXpert paraphrase
+chexpert,Pneumonia,negative,1,a chest radiograph showing no evidence of pneumonia,a chest radiograph depicting no evidence of pneumonia,existing fixed CheXpert paraphrase
+chexpert,Pneumonia,negative,2,a chest x-ray with no evidence of pneumonia,a chest radiograph with no evidence of pneumonia,existing fixed CheXpert paraphrase
+chexpert,Pneumonia,negative,3,a radiographic image showing no evidence of pneumonia,an x-ray image showing no evidence of pneumonia,existing fixed CheXpert paraphrase
+chexpert,Atelectasis,positive,1,a chest radiograph showing atelectasis,a chest radiograph depicting atelectasis,existing fixed CheXpert paraphrase
+chexpert,Atelectasis,positive,2,a chest x-ray with atelectasis,a chest radiograph with atelectasis,existing fixed CheXpert paraphrase
+chexpert,Atelectasis,positive,3,a radiographic image showing atelectasis,an x-ray image showing atelectasis,existing fixed CheXpert paraphrase
+chexpert,Atelectasis,negative,1,a chest radiograph showing no evidence of atelectasis,a chest radiograph depicting no evidence of atelectasis,existing fixed CheXpert paraphrase
+chexpert,Atelectasis,negative,2,a chest x-ray with no evidence of atelectasis,a chest radiograph with no evidence of atelectasis,existing fixed CheXpert paraphrase
+chexpert,Atelectasis,negative,3,a radiographic image showing no evidence of atelectasis,an x-ray image showing no evidence of atelectasis,existing fixed CheXpert paraphrase
+chexpert,Pneumothorax,positive,1,a chest radiograph showing pneumothorax,a chest radiograph depicting pneumothorax,existing fixed CheXpert paraphrase
+chexpert,Pneumothorax,positive,2,a chest x-ray with pneumothorax,a chest radiograph with pneumothorax,existing fixed CheXpert paraphrase
+chexpert,Pneumothorax,positive,3,a radiographic image showing pneumothorax,an x-ray image showing pneumothorax,existing fixed CheXpert paraphrase
+chexpert,Pneumothorax,negative,1,a chest radiograph showing no evidence of pneumothorax,a chest radiograph depicting no evidence of pneumothorax,existing fixed CheXpert paraphrase
+chexpert,Pneumothorax,negative,2,a chest x-ray with no evidence of pneumothorax,a chest radiograph with no evidence of pneumothorax,existing fixed CheXpert paraphrase
+chexpert,Pneumothorax,negative,3,a radiographic image showing no evidence of pneumothorax,an x-ray image showing no evidence of pneumothorax,existing fixed CheXpert paraphrase
+chexpert,Pleural Effusion,positive,1,a chest radiograph showing pleural effusion,a chest radiograph depicting pleural effusion,existing fixed CheXpert paraphrase
+chexpert,Pleural Effusion,positive,2,a chest x-ray with pleural effusion,a chest radiograph with pleural effusion,existing fixed CheXpert paraphrase
+chexpert,Pleural Effusion,positive,3,a radiographic image showing pleural effusion,an x-ray image showing pleural effusion,existing fixed CheXpert paraphrase
+chexpert,Pleural Effusion,negative,1,a chest radiograph showing no evidence of pleural effusion,a chest radiograph depicting no evidence of pleural effusion,existing fixed CheXpert paraphrase
+chexpert,Pleural Effusion,negative,2,a chest x-ray with no evidence of pleural effusion,a chest radiograph with no evidence of pleural effusion,existing fixed CheXpert paraphrase
+chexpert,Pleural Effusion,negative,3,a radiographic image showing no evidence of pleural effusion,an x-ray image showing no evidence of pleural effusion,existing fixed CheXpert paraphrase
+chexpert,Support Devices,positive,1,a chest radiograph showing a support device,a chest radiograph depicting a support device,existing fixed CheXpert paraphrase
+chexpert,Support Devices,positive,2,a chest x-ray with a support device,a chest radiograph with a support device,existing fixed CheXpert paraphrase
+chexpert,Support Devices,positive,3,a radiographic image showing a support device,an x-ray image showing a support device,existing fixed CheXpert paraphrase
+chexpert,Support Devices,negative,1,a chest radiograph showing no evidence of a support device,a chest radiograph depicting no evidence of a support device,existing fixed CheXpert paraphrase
+chexpert,Support Devices,negative,2,a chest x-ray with no evidence of a support device,a chest radiograph with no evidence of a support device,existing fixed CheXpert paraphrase
+chexpert,Support Devices,negative,3,a radiographic image showing no evidence of a support device,an x-ray image showing no evidence of a support device,existing fixed CheXpert paraphrase
+nih,Atelectasis,positive,1,a chest radiograph showing atelectasis,a chest radiograph depicting atelectasis,fixed NIH template substitution matching CheXpert pattern
+nih,Atelectasis,positive,2,a chest x-ray with atelectasis,a chest radiograph with atelectasis,fixed NIH template substitution matching CheXpert pattern
+nih,Atelectasis,positive,3,a radiographic image showing atelectasis,an x-ray image showing atelectasis,fixed NIH template substitution matching CheXpert pattern
+nih,Atelectasis,negative,1,a chest radiograph showing no evidence of atelectasis,a chest radiograph depicting no evidence of atelectasis,fixed NIH template substitution matching CheXpert pattern
+nih,Atelectasis,negative,2,a chest x-ray with no evidence of atelectasis,a chest radiograph with no evidence of atelectasis,fixed NIH template substitution matching CheXpert pattern
+nih,Atelectasis,negative,3,a radiographic image showing no evidence of atelectasis,an x-ray image showing no evidence of atelectasis,fixed NIH template substitution matching CheXpert pattern
+nih,Cardiomegaly,positive,1,a chest radiograph showing cardiomegaly,a chest radiograph depicting cardiomegaly,fixed NIH template substitution matching CheXpert pattern
+nih,Cardiomegaly,positive,2,a chest x-ray with cardiomegaly,a chest radiograph with cardiomegaly,fixed NIH template substitution matching CheXpert pattern
+nih,Cardiomegaly,positive,3,a radiographic image showing cardiomegaly,an x-ray image showing cardiomegaly,fixed NIH template substitution matching CheXpert pattern
+nih,Cardiomegaly,negative,1,a chest radiograph showing no evidence of cardiomegaly,a chest radiograph depicting no evidence of cardiomegaly,fixed NIH template substitution matching CheXpert pattern
+nih,Cardiomegaly,negative,2,a chest x-ray with no evidence of cardiomegaly,a chest radiograph with no evidence of cardiomegaly,fixed NIH template substitution matching CheXpert pattern
+nih,Cardiomegaly,negative,3,a radiographic image showing no evidence of cardiomegaly,an x-ray image showing no evidence of cardiomegaly,fixed NIH template substitution matching CheXpert pattern
+nih,Consolidation,positive,1,a chest radiograph showing pulmonary consolidation,a chest radiograph depicting pulmonary consolidation,fixed NIH template substitution matching CheXpert pattern
+nih,Consolidation,positive,2,a chest x-ray with pulmonary consolidation,a chest radiograph with pulmonary consolidation,fixed NIH template substitution matching CheXpert pattern
+nih,Consolidation,positive,3,a radiographic image showing pulmonary consolidation,an x-ray image showing pulmonary consolidation,fixed NIH template substitution matching CheXpert pattern
+nih,Consolidation,negative,1,a chest radiograph showing no evidence of pulmonary consolidation,a chest radiograph depicting no evidence of pulmonary consolidation,fixed NIH template substitution matching CheXpert pattern
+nih,Consolidation,negative,2,a chest x-ray with no evidence of pulmonary consolidation,a chest radiograph with no evidence of pulmonary consolidation,fixed NIH template substitution matching CheXpert pattern
+nih,Consolidation,negative,3,a radiographic image showing no evidence of pulmonary consolidation,an x-ray image showing no evidence of pulmonary consolidation,fixed NIH template substitution matching CheXpert pattern
+nih,Edema,positive,1,a chest radiograph showing pulmonary edema,a chest radiograph depicting pulmonary edema,fixed NIH template substitution matching CheXpert pattern
+nih,Edema,positive,2,a chest x-ray with pulmonary edema,a chest radiograph with pulmonary edema,fixed NIH template substitution matching CheXpert pattern
+nih,Edema,positive,3,a radiographic image showing pulmonary edema,an x-ray image showing pulmonary edema,fixed NIH template substitution matching CheXpert pattern
+nih,Edema,negative,1,a chest radiograph showing no evidence of pulmonary edema,a chest radiograph depicting no evidence of pulmonary edema,fixed NIH template substitution matching CheXpert pattern
+nih,Edema,negative,2,a chest x-ray with no evidence of pulmonary edema,a chest radiograph with no evidence of pulmonary edema,fixed NIH template substitution matching CheXpert pattern
+nih,Edema,negative,3,a radiographic image showing no evidence of pulmonary edema,an x-ray image showing no evidence of pulmonary edema,fixed NIH template substitution matching CheXpert pattern
+nih,Effusion,positive,1,a chest radiograph showing pleural effusion,a chest radiograph depicting pleural effusion,fixed NIH template substitution matching CheXpert pattern
+nih,Effusion,positive,2,a chest x-ray with pleural effusion,a chest radiograph with pleural effusion,fixed NIH template substitution matching CheXpert pattern
+nih,Effusion,positive,3,a radiographic image showing pleural effusion,an x-ray image showing pleural effusion,fixed NIH template substitution matching CheXpert pattern
+nih,Effusion,negative,1,a chest radiograph showing no evidence of pleural effusion,a chest radiograph depicting no evidence of pleural effusion,fixed NIH template substitution matching CheXpert pattern
+nih,Effusion,negative,2,a chest x-ray with no evidence of pleural effusion,a chest radiograph with no evidence of pleural effusion,fixed NIH template substitution matching CheXpert pattern
+nih,Effusion,negative,3,a radiographic image showing no evidence of pleural effusion,an x-ray image showing no evidence of pleural effusion,fixed NIH template substitution matching CheXpert pattern
+nih,Emphysema,positive,1,a chest radiograph showing emphysema,a chest radiograph depicting emphysema,fixed NIH template substitution matching CheXpert pattern
+nih,Emphysema,positive,2,a chest x-ray with emphysema,a chest radiograph with emphysema,fixed NIH template substitution matching CheXpert pattern
+nih,Emphysema,positive,3,a radiographic image showing emphysema,an x-ray image showing emphysema,fixed NIH template substitution matching CheXpert pattern
+nih,Emphysema,negative,1,a chest radiograph showing no evidence of emphysema,a chest radiograph depicting no evidence of emphysema,fixed NIH template substitution matching CheXpert pattern
+nih,Emphysema,negative,2,a chest x-ray with no evidence of emphysema,a chest radiograph with no evidence of emphysema,fixed NIH template substitution matching CheXpert pattern
+nih,Emphysema,negative,3,a radiographic image showing no evidence of emphysema,an x-ray image showing no evidence of emphysema,fixed NIH template substitution matching CheXpert pattern
+nih,Fibrosis,positive,1,a chest radiograph showing pulmonary fibrosis,a chest radiograph depicting pulmonary fibrosis,fixed NIH template substitution matching CheXpert pattern
+nih,Fibrosis,positive,2,a chest x-ray with pulmonary fibrosis,a chest radiograph with pulmonary fibrosis,fixed NIH template substitution matching CheXpert pattern
+nih,Fibrosis,positive,3,a radiographic image showing pulmonary fibrosis,an x-ray image showing pulmonary fibrosis,fixed NIH template substitution matching CheXpert pattern
+nih,Fibrosis,negative,1,a chest radiograph showing no evidence of pulmonary fibrosis,a chest radiograph depicting no evidence of pulmonary fibrosis,fixed NIH template substitution matching CheXpert pattern
+nih,Fibrosis,negative,2,a chest x-ray with no evidence of pulmonary fibrosis,a chest radiograph with no evidence of pulmonary fibrosis,fixed NIH template substitution matching CheXpert pattern
+nih,Fibrosis,negative,3,a radiographic image showing no evidence of pulmonary fibrosis,an x-ray image showing no evidence of pulmonary fibrosis,fixed NIH template substitution matching CheXpert pattern
+nih,Hernia,positive,1,a chest radiograph showing a hernia,a chest radiograph depicting a hernia,fixed NIH template substitution matching CheXpert pattern
+nih,Hernia,positive,2,a chest x-ray with a hernia,a chest radiograph with a hernia,fixed NIH template substitution matching CheXpert pattern
+nih,Hernia,positive,3,a radiographic image showing a hernia,an x-ray image showing a hernia,fixed NIH template substitution matching CheXpert pattern
+nih,Hernia,negative,1,a chest radiograph showing no evidence of a hernia,a chest radiograph depicting no evidence of a hernia,fixed NIH template substitution matching CheXpert pattern
+nih,Hernia,negative,2,a chest x-ray with no evidence of a hernia,a chest radiograph with no evidence of a hernia,fixed NIH template substitution matching CheXpert pattern
+nih,Hernia,negative,3,a radiographic image showing no evidence of a hernia,an x-ray image showing no evidence of a hernia,fixed NIH template substitution matching CheXpert pattern
+nih,Infiltration,positive,1,a chest radiograph showing pulmonary infiltration,a chest radiograph depicting pulmonary infiltration,fixed NIH template substitution matching CheXpert pattern
+nih,Infiltration,positive,2,a chest x-ray with pulmonary infiltration,a chest radiograph with pulmonary infiltration,fixed NIH template substitution matching CheXpert pattern
+nih,Infiltration,positive,3,a radiographic image showing pulmonary infiltration,an x-ray image showing pulmonary infiltration,fixed NIH template substitution matching CheXpert pattern
+nih,Infiltration,negative,1,a chest radiograph showing no evidence of pulmonary infiltration,a chest radiograph depicting no evidence of pulmonary infiltration,fixed NIH template substitution matching CheXpert pattern
+nih,Infiltration,negative,2,a chest x-ray with no evidence of pulmonary infiltration,a chest radiograph with no evidence of pulmonary infiltration,fixed NIH template substitution matching CheXpert pattern
+nih,Infiltration,negative,3,a radiographic image showing no evidence of pulmonary infiltration,an x-ray image showing no evidence of pulmonary infiltration,fixed NIH template substitution matching CheXpert pattern
+nih,Mass,positive,1,a chest radiograph showing a lung mass,a chest radiograph depicting a lung mass,fixed NIH template substitution matching CheXpert pattern
+nih,Mass,positive,2,a chest x-ray with a lung mass,a chest radiograph with a lung mass,fixed NIH template substitution matching CheXpert pattern
+nih,Mass,positive,3,a radiographic image showing a lung mass,an x-ray image showing a lung mass,fixed NIH template substitution matching CheXpert pattern
+nih,Mass,negative,1,a chest radiograph showing no evidence of a lung mass,a chest radiograph depicting no evidence of a lung mass,fixed NIH template substitution matching CheXpert pattern
+nih,Mass,negative,2,a chest x-ray with no evidence of a lung mass,a chest radiograph with no evidence of a lung mass,fixed NIH template substitution matching CheXpert pattern
+nih,Mass,negative,3,a radiographic image showing no evidence of a lung mass,an x-ray image showing no evidence of a lung mass,fixed NIH template substitution matching CheXpert pattern
+nih,Nodule,positive,1,a chest radiograph showing a lung nodule,a chest radiograph depicting a lung nodule,fixed NIH template substitution matching CheXpert pattern
+nih,Nodule,positive,2,a chest x-ray with a lung nodule,a chest radiograph with a lung nodule,fixed NIH template substitution matching CheXpert pattern
+nih,Nodule,positive,3,a radiographic image showing a lung nodule,an x-ray image showing a lung nodule,fixed NIH template substitution matching CheXpert pattern
+nih,Nodule,negative,1,a chest radiograph showing no evidence of a lung nodule,a chest radiograph depicting no evidence of a lung nodule,fixed NIH template substitution matching CheXpert pattern
+nih,Nodule,negative,2,a chest x-ray with no evidence of a lung nodule,a chest radiograph with no evidence of a lung nodule,fixed NIH template substitution matching CheXpert pattern
+nih,Nodule,negative,3,a radiographic image showing no evidence of a lung nodule,an x-ray image showing no evidence of a lung nodule,fixed NIH template substitution matching CheXpert pattern
+nih,Pleural_Thickening,positive,1,a chest radiograph showing pleural thickening,a chest radiograph depicting pleural thickening,fixed NIH template substitution matching CheXpert pattern
+nih,Pleural_Thickening,positive,2,a chest x-ray with pleural thickening,a chest radiograph with pleural thickening,fixed NIH template substitution matching CheXpert pattern
+nih,Pleural_Thickening,positive,3,a radiographic image showing pleural thickening,an x-ray image showing pleural thickening,fixed NIH template substitution matching CheXpert pattern
+nih,Pleural_Thickening,negative,1,a chest radiograph showing no evidence of pleural thickening,a chest radiograph depicting no evidence of pleural thickening,fixed NIH template substitution matching CheXpert pattern
+nih,Pleural_Thickening,negative,2,a chest x-ray with no evidence of pleural thickening,a chest radiograph with no evidence of pleural thickening,fixed NIH template substitution matching CheXpert pattern
+nih,Pleural_Thickening,negative,3,a radiographic image showing no evidence of pleural thickening,an x-ray image showing no evidence of pleural thickening,fixed NIH template substitution matching CheXpert pattern
+nih,Pneumonia,positive,1,a chest radiograph showing pneumonia,a chest radiograph depicting pneumonia,fixed NIH template substitution matching CheXpert pattern
+nih,Pneumonia,positive,2,a chest x-ray with pneumonia,a chest radiograph with pneumonia,fixed NIH template substitution matching CheXpert pattern
+nih,Pneumonia,positive,3,a radiographic image showing pneumonia,an x-ray image showing pneumonia,fixed NIH template substitution matching CheXpert pattern
+nih,Pneumonia,negative,1,a chest radiograph showing no evidence of pneumonia,a chest radiograph depicting no evidence of pneumonia,fixed NIH template substitution matching CheXpert pattern
+nih,Pneumonia,negative,2,a chest x-ray with no evidence of pneumonia,a chest radiograph with no evidence of pneumonia,fixed NIH template substitution matching CheXpert pattern
+nih,Pneumonia,negative,3,a radiographic image showing no evidence of pneumonia,an x-ray image showing no evidence of pneumonia,fixed NIH template substitution matching CheXpert pattern
+nih,Pneumothorax,positive,1,a chest radiograph showing pneumothorax,a chest radiograph depicting pneumothorax,fixed NIH template substitution matching CheXpert pattern
+nih,Pneumothorax,positive,2,a chest x-ray with pneumothorax,a chest radiograph with pneumothorax,fixed NIH template substitution matching CheXpert pattern
+nih,Pneumothorax,positive,3,a radiographic image showing pneumothorax,an x-ray image showing pneumothorax,fixed NIH template substitution matching CheXpert pattern
+nih,Pneumothorax,negative,1,a chest radiograph showing no evidence of pneumothorax,a chest radiograph depicting no evidence of pneumothorax,fixed NIH template substitution matching CheXpert pattern
+nih,Pneumothorax,negative,2,a chest x-ray with no evidence of pneumothorax,a chest radiograph with no evidence of pneumothorax,fixed NIH template substitution matching CheXpert pattern
+nih,Pneumothorax,negative,3,a radiographic image showing no evidence of pneumothorax,an x-ray image showing no evidence of pneumothorax,fixed NIH template substitution matching CheXpert pattern
